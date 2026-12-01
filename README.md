@@ -33,5 +33,3 @@ Um site para anotar receitas e despesas e mostrar o saldo.
 Nome do projeto: Controle Financeiro
 Integrante: [Antonio Diogo dos santos]
 Descrição: Site feito com HTML, CSS e JavaScript para registrar receitas e despesas e calcular o saldo. Os dados ficam salvos no LocalStorage.
-GitHub: []
-Vercel: []
