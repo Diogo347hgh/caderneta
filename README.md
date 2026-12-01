@@ -53,15 +53,15 @@ README.md
 
 ## Testes realizados
 
-| Teste | Resultado esperado |
-|---|---|
-| Enviar formulário vazio | Mensagens de erro nos 4 campos |
-| Valor 0 ou negativo | Erro "maior que zero" |
-| Adicionar receita de 1000 e despesa de 250 | Saldo R$ 750,00 |
-| Recarregar a página | Dados continuam (LocalStorage) |
-| Editar um lançamento | Valores atualizam, saldo recalcula |
-| Excluir (confirmar e cancelar) | Remove só se confirmar |
-| Filtro por mês e por tipo | Lista e totais refletem o filtro |
-| Tela de 360 px | Sem rolagem horizontal |
+ Teste | Resultado esperado 
+
+ Enviar formulário vazio  Mensagens de erro nos 4 campos 
+Valor 0 ou negativo  Erro "maior que zero" 
+ Adicionar receita de 1000 e despesa de 250  Saldo R$ 750,00 
+ Recarregar a página Dados continuam (LocalStorage) 
+ Editar um lançamento  Valores atualizam, saldo recalcula 
+ Excluir (confirmar e cancelar)  Remove só se confirmar 
+ Filtro por mês e por tipo  Lista e totais refletem o filtro 
+ Tela de 360 px  Sem rolagem horizontal 
 
 
