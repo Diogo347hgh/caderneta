@@ -64,14 +64,4 @@ README.md
 | Filtro por mês e por tipo | Lista e totais refletem o filtro |
 | Tela de 360 px | Sem rolagem horizontal |
 
-## Como executar localmente
 
-Não precisa instalar nada. Baixe ou clone o repositório e abra o arquivo `index.html` no navegador.
-
-```
-git clone https://github.com/SEU-USUARIO/caderneta.git
-```
-
-## Tecnologias
-
-HTML5 · CSS3 · JavaScript (ES6) · LocalStorage
