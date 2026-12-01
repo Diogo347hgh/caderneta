@@ -34,4 +34,5 @@ Nome do projeto: Controle Financeiro
 Integrante: [Antonio Diogo dos santos]
 Descrição: Site feito com HTML, CSS e JavaScript para registrar receitas e despesas e calcular o saldo. Os dados ficam salvos no LocalStorage.
 GitHub: [https://github.com/Diogo347hgh/caderneta.git]
-Hospedado em: [main-harlequin-dliwxnzu.edgeone.dev]
+
+Hospedado em: [https://regular-amethyst-0emwpngs.edgeone.dev]
